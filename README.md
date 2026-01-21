@@ -9,7 +9,7 @@ The project applies machine learning techniques to analyze the social interactio
 To run the system, execute the following command from the project root:
 
 ```bash
-python main.py
+jupyter notebook main.ipynb
 ```
 
 ---
